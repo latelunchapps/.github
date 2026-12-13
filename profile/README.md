@@ -9,7 +9,8 @@ Small apps. Useful details. A little personality.
 🍀 &nbsp;**[Eden](https://eden.latelunch.app)** — Your Envato sales, without refreshing the dashboard.\
 🐙 &nbsp;**[Octostack](https://octostack.latelunch.app)** — A pocket-sized home for Stack Exchange.\
 🟩 &nbsp;**[Contribution Graphs for GitHub](https://contributions.latelunch.app)** — Your contribution graph, closer to hand.\
-✨ &nbsp;**[Sticker Creator Studio](https://stickers.latelunch.app)** — Make something worth sticking in a chat.
+✨ &nbsp;**[Sticker Creator Studio](https://stickers.latelunch.app)** — Make something worth sticking in a chat.\
+⏱️ &nbsp;**[HIIT Timer for Apple Watch](https://hiit-timer.latelunch.app)** — Interval, Tabata, EMOM and AMRAP, right on your wrist.
 
 ### Open kitchen
 
